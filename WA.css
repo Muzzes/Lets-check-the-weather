@@ -1,0 +1,103 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:black;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Header Styles */
+.head {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.heading {
+    font-size: 36px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Weather Info Container */
+.weather-info {
+    max-width: 450px;
+    margin: 80px auto 20px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+/* Input Container */
+.input-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+input[type="text"] {
+    width: 70%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+#search {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#search:hover {
+    transform: scale(1.1);
+}
+
+/* Weather Image */
+.weather {
+    width: 120px;
+    height: 120px;
+    margin: 15px 0;
+}
+
+/* Weather Details */
+.details p {
+    margin: 5px 0;
+    font-size: 20px;
+}
+
+#degree {
+    font-size: 50px;
+    font-weight: bold;
+    color: #f8d210;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#city {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+#time {
+    font-style: italic;
+    font-size: 16px;
+    opacity: 0.8;
+}
